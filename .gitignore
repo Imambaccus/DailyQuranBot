@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+daily_quran_channel.json
+daily_quran_channels.json
